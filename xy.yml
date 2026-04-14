@@ -10,3 +10,8 @@ name: Hello
 - github:
     key: "xipid/agentic"
     target: "deps/$USER/$REPO"
+
+
+- exec:
+    cmd: "./hi.sh"
+    run_at_store: true
