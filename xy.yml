@@ -1,0 +1,12 @@
+
+
+name: Hello
+
+
+- github:
+    key: "xipid/nodeorm"
+    target: "deps/$USER/$REPO"
+
+- github:
+    key: "xipid/agentic"
+    target: "deps/$USER/$REPO"
